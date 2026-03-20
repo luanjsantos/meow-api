@@ -1,0 +1,17 @@
+[
+  { "id": 1, "fact": "Cats sleep 12–16 hours a day." },
+  { "id": 2, "fact": "A group of cats is called a clowder." },
+  { "id": 3, "fact": "Cats can make over 100 different vocalizations, dogs can only make about 10." },
+  { "id": 4, "fact": "A cat's nose print is unique, like a human fingerprint." },
+  { "id": 5, "fact": "Cats can jump up to 6 times their length." },
+  { "id": 6, "fact": "The first cat in space was Félicette, a French cat, in 1963." },
+  { "id": 7, "fact": "Cats use their whiskers to detect if they can fit through a space." },
+  { "id": 8, "fact": "A cat's hearing is much more sensitive than a dog's or human's." },
+  { "id": 9, "fact": "Cats have a third eyelid called the haw, which protects their eye." },
+  { "id": 10, "fact": "An adult cat only meows at humans, not at other cats." },
+  { "id": 11, "fact": "Cats spend about 30% of their waking hours grooming themselves." },
+  { "id": 12, "fact": "Indoor cats live 3 times longer than outdoor cats on average." },
+  { "id": 13, "fact": "Cats can rotate their ears 180 degrees." },
+  { "id": 14, "fact": "A cat's purr vibrates at 25–50 Hz, which can help heal bones." },
+  { "id": 15, "fact": "The oldest cat ever recorded was Creme Puff, who lived to 38 years." }
+]

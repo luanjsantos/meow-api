@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Persian",
+    "origin": "Iran",
+    "temperament": ["gentle", "calm", "affectionate"],
+    "lifespan": "14-15 years",
+    "weight_kg": { "min": 3.2, "max": 5.4 },
+    "coat": "long",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Persian_Cat.jpg/640px-White_Persian_Cat.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Maine Coon",
+    "origin": "United States",
+    "temperament": ["friendly", "playful", "intelligent"],
+    "lifespan": "12-15 years",
+    "weight_kg": { "min": 4.0, "max": 8.2 },
+    "coat": "long",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Maine_Coon_cat_by_Tomitheos.JPG/640px-Maine_Coon_cat_by_Tomitheos.JPG"
+  },
+  {
+    "id": 3,
+    "name": "Siamese",
+    "origin": "Thailand",
+    "temperament": ["social", "talkative", "curious"],
+    "lifespan": "12-20 years",
+    "weight_kg": { "min": 2.5, "max": 4.5 },
+    "coat": "short",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Siam_lilacpoint.jpg/640px-Siam_lilacpoint.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Bengal",
+    "origin": "United States",
+    "temperament": ["energetic", "playful", "athletic"],
+    "lifespan": "10-16 years",
+    "weight_kg": { "min": 3.6, "max": 7.3 },
+    "coat": "short",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/640px-Paintedcats_Red_Star_standing.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Scottish Fold",
+    "origin": "Scotland",
+    "temperament": ["sweet", "calm", "adaptable"],
+    "lifespan": "11-14 years",
+    "weight_kg": { "min": 2.7, "max": 6.0 },
+    "coat": "short",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Adult_Scottish_Fold.jpg/640px-Adult_Scottish_Fold.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ragdoll",
+    "origin": "United States",
+    "temperament": ["docile", "gentle", "affectionate"],
+    "lifespan": "12-17 years",
+    "weight_kg": { "min": 4.5, "max": 9.0 },
+    "coat": "long",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/RedRagdoll.jpg/640px-RedRagdoll.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Sphynx",
+    "origin": "Canada",
+    "temperament": ["curious", "mischievous", "loyal"],
+    "lifespan": "8-14 years",
+    "weight_kg": { "min": 3.5, "max": 5.5 },
+    "coat": "hairless",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Juvenile_Sphynx.jpg/640px-Juvenile_Sphynx.jpg"
+  },
+  {
+    "id": 8,
+    "name": "British Shorthair",
+    "origin": "United Kingdom",
+    "temperament": ["easygoing", "calm", "independent"],
+    "lifespan": "12-20 years",
+    "weight_kg": { "min": 3.6, "max": 7.7 },
+    "coat": "short",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Britishblue.jpg/640px-Britishblue.jpg"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "Whiskers", "gender": "male", "origin": "English" },
+  { "id": 2, "name": "Luna", "gender": "female", "origin": "Latin" },
+  { "id": 3, "name": "Shadow", "gender": "male", "origin": "English" },
+  { "id": 4, "name": "Bella", "gender": "female", "origin": "Italian" },
+  { "id": 5, "name": "Mittens", "gender": "female", "origin": "English" },
+  { "id": 6, "name": "Oliver", "gender": "male", "origin": "Latin" },
+  { "id": 7, "name": "Nala", "gender": "female", "origin": "African" },
+  { "id": 8, "name": "Leo", "gender": "male", "origin": "Latin" },
+  { "id": 9, "name": "Cleo", "gender": "female", "origin": "Greek" },
+  { "id": 10, "name": "Mochi", "gender": "female", "origin": "Japanese" },
+  { "id": 11, "name": "Sushi", "gender": "male", "origin": "Japanese" },
+  { "id": 12, "name": "Pepper", "gender": "male", "origin": "English" },
+  { "id": 13, "name": "Ginger", "gender": "female", "origin": "English" },
+  { "id": 14, "name": "Simba", "gender": "male", "origin": "Swahili" },
+  { "id": 15, "name": "Chloe", "gender": "female", "origin": "Greek" }
+]
