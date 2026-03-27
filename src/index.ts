@@ -3,6 +3,8 @@ import cors from 'cors';
 import breedsRouter from './breeds/breed.controller';
 import factsRouter from './facts/fact.controller';
 import namesRouter from './names/name.controller';
+import { notFoundHandler } from './shared/middleware/not-found';
+import { errorHandler } from './shared/middleware/error-handler';
 
 const app = express();
 const PORT = process.env.PORT ?? 3000;
@@ -38,10 +40,8 @@ app.use('/breeds', breedsRouter);
 app.use('/facts', factsRouter);
 app.use('/names', namesRouter);
 
-// 404 handler
-app.use((_req, res) => {
-  res.status(404).json({ error: 'Route not found 😿' });
-});
+app.use(notFoundHandler);
+app.use(errorHandler);
 
 app.listen(PORT, () => {
   console.log(`🐱 Meow API running at http://localhost:${PORT}`);
