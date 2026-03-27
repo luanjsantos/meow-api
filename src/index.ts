@@ -1,8 +1,8 @@
 import express from 'express';
 import cors from 'cors';
-import breedsRouter from './routes/breeds';
-import factsRouter from './routes/facts';
-import namesRouter from './routes/names';
+import breedsRouter from './breeds/breed.controller';
+import factsRouter from './facts/fact.controller';
+import namesRouter from './names/name.controller';
 
 const app = express();
 const PORT = process.env.PORT ?? 3000;
